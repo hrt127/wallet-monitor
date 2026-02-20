@@ -44,7 +44,7 @@
   "homepage": "https://github.com/xlabs/wallet-monitor#readme",
   "dependencies": {
     "@cosmjs/proto-signing": "^0.31.1",
-    "@cosmjs/stargate": "^0.31.3",
+    "@cosmjs/stargate": "^0.38.1",
     "@ethersproject/bignumber": "^5.7.0",
     "@mysten/sui.js": "^0.32.2",
     "@solana/spl-token": "^0.3.7",
@@ -55,7 +55,7 @@
     "bs58": "^5.0.0",
     "elliptic": "^6.6.1",
     "ethers": "^5.7.0",
-    "koa": "^2.14.1",
+    "koa": "^3.0.3",
     "koa-router": "^12.0.0",
     "nice-grpc": "^2.1.4",
     "prom-client": "^14.2.0",
